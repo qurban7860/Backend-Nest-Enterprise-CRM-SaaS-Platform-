@@ -49,7 +49,7 @@ graph TD
 
 ### Prerequisites
 - Node.js (v18+)
-- PostgreSQL instance
+- PostgreSQL 
 
 ### Installation
 1. Install dependencies:
